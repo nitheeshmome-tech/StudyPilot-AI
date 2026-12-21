@@ -19,4 +19,4 @@ __pycache__/
 chroma_db/
 
 # VS Code settings
-.vscode/
+.vscode/Get-Content .gitignore

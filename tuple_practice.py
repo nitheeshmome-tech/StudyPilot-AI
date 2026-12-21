@@ -1,0 +1,5 @@
+t = ("alex",23,"aiml")
+print(t)
+print(t[0])
+print(t[2])
+print(len(t))
