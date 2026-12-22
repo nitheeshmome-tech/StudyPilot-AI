@@ -1,0 +1,3 @@
+Welcome to study pilot ai
+This is a study tracker application
+This is an additional line added to the file.
